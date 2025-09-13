@@ -1,0 +1,54 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+</head>
+
+<body>
+    <h5>User Details from json placeholder</h5>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Username</th>
+                <th>Email</th>
+                <th>City</th>
+                <th>Company</th>
+            </tr>
+        </thead>
+
+        <tbody id="target">
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>
+<script>
+    async function getAllUsers() {
+        const apiUrl = "https://jsonplaceholder.typicode.com/users";
+
+        var response = await fetch(apiUrl);
+        var userList = await response.json();
+        var rows = "";
+
+        var target = document.getElementById("target");
+
+        userList.forEach(element => {
+            console.log(element.username + " - " + element.email + " - " + element.address.city + " - " + element.company.name);
+             rows += '<tr> <td>'+element.username+'</td> <td>'+element.email +'</td> <td>'+element.address.city +'</td>  <td>'+element.company.name+'</td></tr>';
+
+            
+        });
+        target.innerHTML = rows;
+        // console.log(userList);
+
+    }
+
+    getAllUsers();
+
+
+</script>

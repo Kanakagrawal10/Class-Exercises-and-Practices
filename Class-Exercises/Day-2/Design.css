@@ -1,0 +1,56 @@
+/*
+.heading{
+    color: red;
+    font-style: italic;
+}
+*/
+
+div.heading{
+    color: blueviolet;
+    font-style: italic;
+}
+b.heading{
+    color: orange;
+}
+
+.introduction>b{
+    color: maroon;
+}
+
+b{
+    text-decoration: underline;
+}
+
+.introduction p b{
+    font-style: italic;
+}
+
+.introduction>b{
+    color: goldenrod;
+}
+.form{
+    background-color: antiquewhite;
+    padding: 10px;
+    border: black 2px solid;
+    width: 300px;
+}
+
+.form label{
+    display: block;
+}
+
+form .input-group{
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 15px;
+}
+.form input{
+    color: blue;
+    margin-top: 5px;
+    border: none;
+    background-color: antiquewhite;
+    display: block;
+    width: 100%;
+    height: 40px;
+}

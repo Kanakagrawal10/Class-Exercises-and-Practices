@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="addTodo(event)">
+        <div>
+            <label for="userid">UserId</label>
+            <input type="number" id="userid" name="userid" required/>
+        </div>
+
+        <div>
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required/>
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required/>
+        </div>
+
+        <div>
+            <button type="submit">Save ToDo</button>
+        </div>
+    </form>
+
+</body>
+</html>
+
+<script>
+    async function addTodo() {
+        event.preventDefault();
+        const apiurl = "https://jsonplaceholder.typicode.com/todos";
+
+        var jsonObject ={
+            userId:document.getElementById("userid").value,
+            title:document.getElementById("title").value,
+            completed:false
+        };
+        $.ajax({
+            url:apiurl,
+            method:"POST",
+            data:JSON.stringify(jsonObject),
+            contentType:"application/jason",
+            success: function(response){
+                console.log(response);
+            },
+            error:function(err){
+                console.log(err);
+            }
+
+        });
+    }
+</script>

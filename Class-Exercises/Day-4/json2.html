@@ -1,0 +1,40 @@
+<script>
+    var classroom = {
+        students: [
+            {
+                name:"Deepesh",
+                age:26,
+                subjects:["Maths","Physics","Chemistry"]
+            },
+
+            {
+                name:"Raj",
+                age:26,
+                subjects:["Maths","Physics","Chemistry"]
+
+            },
+
+            {
+                name:"Deva",
+                age:26,
+                subjects:["Maths","Physics","Chemistry"]
+            },
+
+            {
+                name:"Deepu",
+                age:26,
+                subjects:["Maths","Physics","Chemistry"]
+            }
+        ]
+    };
+
+    //convert json to string
+    console.log(classroom);
+    const jsonString = JSON.stringify(classroom);
+    console.log(jsonString);
+
+    //convert string to JSON//
+    const myJson = JSON.parse(jsonString);
+    console.log(myJson);
+
+</script>

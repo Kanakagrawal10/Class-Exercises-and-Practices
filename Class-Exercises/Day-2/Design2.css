@@ -1,0 +1,31 @@
+.box-1{
+    border: black 2px solid;
+    padding: 5px;
+    width: 400px;
+    height: 100px;
+    overflow-x: scroll;
+}
+.box-2{
+    border: black 2px solid;
+    padding: 5px;
+    width: 400px;
+    min-height: 100px;
+    background: url(https://rare-gallery.com/mocahbig/1355975-Roronoa-ZoroOne-Piece-4k-Ultra-HD-Wallpaper.jpg);
+    background-size: contain;
+}
+
+.box-3{
+    border: black 2px solid;
+    padding: 5px;
+    width: 400px;
+    max-height: 100px;
+
+}
+.box-4{
+    border: black 2px solid;
+    padding: 5px;
+    width: 400px;
+    min-height: 100px;
+    max-height: 500px;
+    overflow-y: scroll;
+}

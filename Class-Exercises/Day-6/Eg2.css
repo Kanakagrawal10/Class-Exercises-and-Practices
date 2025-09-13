@@ -1,0 +1,11 @@
+.table-1 thead tr:nth-child(1) th{
+    background-color: rgb(37, 37, 205);
+}
+
+.table-1 tbody tr:nth-child(odd) td{
+    background-color: beige;
+}
+
+.table-1 tbody tr:last-child td{
+    background-color: rgb(20, 20, 204);
+}

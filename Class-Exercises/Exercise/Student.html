@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Flowers School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="school_logo.png" alt="School Logo">
+            </div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#" id="profile-btn">Student Profile</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="welcome-section">
+            <h1>Welcome to Spring Flowers School!</h1>
+        </section>
+
+        <section id="profile-section" style="display:none;">
+            <h2>Student Profile</h2>
+            <p><strong>Name:</strong> [Student Name]</p>
+            <p><strong>ID:</strong> [Student ID]</p>
+            <p><strong>Class:</strong> [Class Name]</p>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('profile-btn').addEventListener('click', function() {
+            document.getElementById('profile-section').style.display = 'block';
+            document.getElementById('welcome-section').style.display = 'none';
+        });
+    </script>
+</body>
+</html>

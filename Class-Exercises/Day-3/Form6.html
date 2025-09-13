@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Marks</h2>
+        <form id="marksForm">
+            <div class="form-group">
+                <label for="subject1">Subject 1 Marks:</label>
+                <input type="number" id="subject1" name="subject1" required>
+            </div>
+            <div class="form-group">
+                <label for="subject2">Subject 2 Marks:</label>
+                <input type="number" id="subject2" name="subject2" required>
+            </div>
+            <div class="form-group">
+                <label for="subject3">Subject 3 Marks:</label>
+                <input type="number" id="subject3" name="subject3" required>
+            </div>
+            <button type="button" onclick="calculateAverage()">Calculate Average</button>
+        </form>
+        <p id="result"></p>
+    </div>
+</body>
+</html>
+
+<script>
+
+    function calculateAverage() {
+    // Get the values from the input fields
+    const subject1 = parseFloat(document.getElementById('subject1').value);
+    const subject2 = parseFloat(document.getElementById('subject2').value);
+    const subject3 = parseFloat(document.getElementById('subject3').value);
+
+    // Check if the inputs are valid numbers
+    if (isNaN(subject1) || isNaN(subject2) || isNaN(subject3)) {
+        console.log("Please enter valid marks for all subjects.");
+        alert("Please enter valid marks for all subjects.");
+        return;
+    }
+
+    // Calculate the average
+    const average = (subject1 + subject2 + subject3) / 3;
+
+    // Log the average to the console
+    console.log(`The average marks are: ${average.toFixed(2)}`);
+
+    // Optionally, display the result on the page
+    document.getElementById('result').textContent = `The average marks are: ${average.toFixed(2)}`;
+}
+
+</script>

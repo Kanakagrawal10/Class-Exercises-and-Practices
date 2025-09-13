@@ -1,0 +1,68 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+</head>
+
+<body>
+    <h5>List of todos from json placeholder</h5>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="target">
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>
+
+<script>
+    // async function getAllUsers() {
+    //     const apiUrl = "https://jsonplaceholder.typicode.com/users";
+
+    //     var response = await fetch(apiUrl);
+    //     var userList = await response.json();
+    //     console.log(userList);
+
+    // }
+
+    // getAllUsers();
+
+
+
+    async function getToDos() {
+        const apiUrl = "https://jsonplaceholder.typicode.com/todos";
+
+        var response = await fetch(apiUrl);
+        var ToDoList = await response.json();
+        var rows = "";
+
+        var target = document.getElementById("target");
+
+        ToDoList.forEach(temp => {
+            console.log(temp['id'] + " - " + temp['title'] + " - " + temp['completed']);
+            rows += '<tr> <td>'+temp['id']+'</td> <td>'+temp['title']+'</td> <td>'+temp['completed']+'</td> </tr>';
+        });
+        target.innerHTML = rows;
+
+
+
+
+
+
+    }
+
+    getToDos();
+
+</script>

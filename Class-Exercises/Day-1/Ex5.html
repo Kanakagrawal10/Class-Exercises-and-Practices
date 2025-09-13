@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses & Interests</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+        .left-column {
+            flex: 2;
+        }
+        .right-column {
+            flex: 1;
+            text-align: right;
+        }
+        .header {
+            background-color: #d1e2f3;
+            color: #2c5890;
+            padding: 10px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .category-header {
+            background-color: #e6e6e6;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="left-column">
+            <div class="header">Courses</div>
+            <p>Here are some courses I've taken:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Number</th>
+                        <th>Course Title</th>
+                        <th>Semester Taken</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="3" class="category-header">For Credit</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#">6.813</a></td>
+                        <td>User Interface Design</td>
+                        <td>Spring 2014</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#">6.034</a></td>
+                        <td>Artificial Intelligence</td>
+                        <td>Fall 2013</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#">6.006</a></td>
+                        <td>Introduction to Algorithms</td>
+                        <td>Fall 2013</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" class="category-header">Listener</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#">6.867</a></td>
+                        <td>Machine Learning</td>
+                        <td>Fall 2013</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#">6.830</a></td>
+                        <td>Database Systems</td>
+                        <td>Fall 2012</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <div class="right-column">
+            <img src="ex4-example.png" alt="A golden retriever wearing safety goggles in a lab setting" style="max-width: 100%; height: auto;">
+        </div>
+    </div>
+
+    <div class="header" style="margin-top: 20px;">Interests</div>
+    <p>I am interested in <b>HCI</b>, memes, and youtube videos.</p>
+
+</body>
+</html>

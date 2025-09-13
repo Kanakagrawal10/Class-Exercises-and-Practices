@@ -1,0 +1,17 @@
+.my-form{
+    background-color: rgb(48, 10, 160);
+    margin: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: rgb(213, 41, 41) 6px solid;
+}
+
+.my-form label{
+    color: white;
+
+}
+.my-form input, .my-form select{
+    border-radius: 0;
+    border: none;
+    border-bottom: red 5px solid;
+}

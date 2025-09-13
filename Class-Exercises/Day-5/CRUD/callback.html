@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<script>
+    function printAnswer(value){
+        console.log("Answer :" + value);
+    }
+    function add(a, b, callback){
+        var c = a+b;
+        callback(c);
+    }
+
+    function sub(a, b, callback){
+        var c = a - b;
+        callback(c);
+    }
+
+    var c = add(10,20, printAnswer);
+
+    var c = sub(20, 30, printAnswer);
+    
+</script>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>status</th>
+            </tr>
+        </thead>
+
+        <tbody id = "target">
+
+        </tbody>
+    </table>
+</body>
+</html>
+
+<script>
+    async function getTodos() {
+        const apiurl = "https://jsonplaceholder.typicode.com/todos";
+        
+        var response = await fetch(apiurl);
+        var ToDoList = await response.json();
+        var rows = "";
+
+        var target = document.getElementById("target");
+
+
+        ToDoList.forEach(temp => {
+            console.log(temp['id'] + " - " + temp['title'] + " - " + temp['completed']);
+
+            rows += '<tr> <td>' + temp['id']+'</td> <td>' + temp['title']+'</td> <td>' + temp['completed']+'</td> </tr>';
+        });
+        target.innerHTML = rows;
+    }
+
+    getTodos();
+
+</script>

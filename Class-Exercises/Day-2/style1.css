@@ -1,0 +1,19 @@
+.btn-secondary{
+    background-color: black;
+    border-color: blue;
+}
+.btn.primary,
+.btn-info:hover{
+    background-color: brown;
+    border-color: brown;
+}
+
+.card-title{
+    font-size: 20px;
+}
+
+@media (max-width: 640px) {
+    .card-title{
+        font: size 20px;
+    }
+}

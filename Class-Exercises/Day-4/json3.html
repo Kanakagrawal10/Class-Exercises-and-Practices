@@ -1,0 +1,19 @@
+<script>
+    function test(){
+        return new Promise(resolve =>{
+            setTimeout(()=>{
+                resolve("Good EVening");
+            }, 5000);
+        });
+        
+    }
+
+    async function trail() {
+        var response = await test();
+        console.log(response);
+        
+    }
+
+    trail();
+
+</script>

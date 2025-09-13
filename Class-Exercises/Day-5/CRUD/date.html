@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+    test();
+
+    function test(){
+        var currentDate = new Date();
+        console.log(currentDate);
+
+        var dob = new Date(2003, 6, 3);
+        console.log(dob);
+
+        var trainDateTime = new Date("2025-08-15T16:30:45");
+        console.log(trainDateTime);
+
+        console.log(trainDateTime.getFullYear());
+        console.log(trainDateTime.getMonth());
+        console.log(trainDateTime.getDate());
+        console.log(trainDateTime.getDay());
+        console.log(trainDateTime.getHours());
+        console.log(trainDateTime.getMinutes());
+        console.log(trainDateTime.getSeconds());
+
+        console.log(trainDateTime.setDate(20));
+        console.log("train data after date change : ",trainDateTime);
+    }
+</script>

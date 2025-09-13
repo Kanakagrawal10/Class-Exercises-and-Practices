@@ -1,0 +1,19 @@
+.table-1 thead tr th{
+    background-color: brown;
+    color: #fff;
+}
+
+.table-1 tbody tr:nth-child(even) td{
+    background-color: rgb(67, 19, 172);
+    color: #000000;
+}
+
+.table-1 tbody tr:nth-child(odd) td{
+    background-color: #0c24db;
+    color: #000000;
+}
+
+.table-1 tbody tr:nth-child(n+4) td{
+    background-color: antiquewhite;
+    color: #000000;
+}

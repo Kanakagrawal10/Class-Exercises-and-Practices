@@ -1,0 +1,28 @@
+<script>
+    //object literals//
+    var student = {
+        name :"Deepesh",
+        age :23,
+        gender:"Male",
+        writeExam : function(){
+            console.log(this.name + "is writing exam");
+        },
+        add : function (a, b){
+            console.log("Sum:" + (a+b));
+        },
+        findEven:function(a){
+            if(a%2==0){
+                console.log(a+"is even");
+            }
+            else{
+                console.log(a+"is odd");
+
+            }
+        }
+    };
+    console.log(student.name);
+    student.writeExam();
+    student.add(10,20);
+    student.findEven(11);
+
+</script>
